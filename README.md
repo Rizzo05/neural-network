@@ -28,13 +28,6 @@ An object-oriented neural network framework written in C++17. It builds a networ
 make
 ./neuralnetwork
 ```
-
-To remove build output:
-
-```bash
-make clean
-```
-
 ## Example
 
 `main.cpp` builds a network with one block containing a `LinearLayer(3, 2)` followed by a `ReLUActivation`:
